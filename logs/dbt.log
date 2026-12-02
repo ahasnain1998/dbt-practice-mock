@@ -1,0 +1,29 @@
+[0m08:18:48.875471 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aaf6e40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1034d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c103750>]}
+
+
+============================== 08:18:48.881671 | 08af7712-a82c-4750-84dc-eed2f5224d9c ==============================
+[0m08:18:48.881671 [info ] [MainThread]: Running with dbt=1.11.7
+[0m08:18:48.882259 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'debug': 'False', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'write_json': 'True', 'invocation_command': 'dbt init --skip-profile-setup airbnb', 'indirect_selection': 'eager', 'no_print': 'None', 'log_cache_events': 'False', 'profiles_dir': '/Users/aliakbarhasnain/.dbt', 'quiet': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'static_parser': 'True', 'printer_width': '80', 'introspect': 'True', 'log_path': 'logs', 'log_format': 'default', 'target_path': 'None'}
+[0m08:18:48.954651 [info ] [MainThread]: Creating dbt configuration folder at /Users/aliakbarhasnain/.dbt
+[0m08:18:48.957627 [debug] [MainThread]: Starter project path: /Users/aliakbarhasnain/Desktop/dbt-practice-mock/dbt-practice-mock/.venv/lib/python3.13/site-packages/dbt/include/starter_project
+[0m08:18:48.966171 [info ] [MainThread]: 
+Your new dbt project "airbnb" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m08:18:48.985155 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.21493563, "process_in_blocks": "0", "process_kernel_time": 0.390294, "process_mem_max_rss": "108625920", "process_out_blocks": "0", "process_user_time": 1.555834}
+[0m08:18:48.985784 [debug] [MainThread]: Command `dbt init` succeeded at 08:18:48.985664 after 0.22 seconds
+[0m08:18:48.986151 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1523f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1cef90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c1458c0>]}
+[0m08:18:48.986503 [debug] [MainThread]: Flushing usage events
+[0m08:18:49.652570 [debug] [MainThread]: An error was encountered while trying to flush usage events
