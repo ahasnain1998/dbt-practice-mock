@@ -1,8 +1,14 @@
+{{
+    config(
+        materialized='view'
+    )
+}}
+
 with src_listings as (
     select * from {{ ref('src_listings') }}
 )
 select 
-    listing_id,
+    listing_id,        
     listing_name,
     listing_url,
     room_type,

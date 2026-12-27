@@ -11,8 +11,7 @@ with src_reviews as (
 select * from src_reviews
 where review_text is not null
 
-{%
-    if is_incremental()%}:
-        where review_date > select max(review_date) from {{ this }}
+{% if is_incremental() %}
+    and review_date > (select max(review_date) from {{ this }})
 {% endif %}
 

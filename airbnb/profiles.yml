@@ -3,14 +3,15 @@ airbnb:
     dev:
       type: snowflake
       account: mtblxeo-qg90129
-      user: dbt
-
+      user: DBT_AIRBNB
       role: TRANSFORM
-      private_key: "-----BEGIN ENCRYPTED PRIVATE KEY-----\nMIIFNTBfBgkqhkiG9w0BBQ0wUjAxBgkqhkiG9w0BBQwwJAQQEdgoZ9qvp/ly3zX/\n8/KrPwICCAAwDAYIKoZIhvcNAgkFADAdBglghkgBZQMEASoEEKtFubXU3sLCgurI\nFNP3VrYEggTQ+/KbaD4/VMx2MR6V+zHAw6ApsqGbCVQ/SL04GtiRDW27wypbcfrX\n1EgOlvU4n8a9DFYAHVrzifyYFLIGtIBEK3L+BLX8I/dx6FIh7bNOca46xA/q4I7W\njntOfxuf9KXgEWU7ysmfDR1hv4tK5oSjNvylk3ntyeUknj1YxQe+TY1nv3tV4yyB\nzFd/N4zQXQi/l59AtWuDqemVE/fwpvE59s3YydBG0yHg6ktwXZD+dBLujQTOy81T\ntB+DTwZHLV8qeL9Tmhauxcm3fyO3ysozRMWH+ZlYfEOp+G3Isc4NDF/qXt7uWTPE\nETVwzoT8x56gcBIRrairrCGZupzNqGXNbSn5gz3olsMVpdgCpeM1Rn5EbqqN5oE2\nYEAWpg2z65t8sLp4M450x5U0uuC+rGYc4yK/NYsmvjdwlh88ttpyewIyiJY9FoVB\na51SmEaA5T3CIgipuH8JawFLIYkXoIJCYlSRivQDall7T7s5yYlSqkqRPMDBba/L\ntFGoNja3vDZYImycVnYOV8YylFsg2r0oMC59eTlAlYNCIaoFIgiA+c3Q2UWYCsar\nM0k+JVwOjYqWMnYITaS+0ZJWJBLiCXpz30w4cmpYc26MbQN37znUsm8gBuzlK4H9\nDLVD4DxyhCdxrvxnms1vGLGW9rUaehVj/dqOXoIbdSx1tBpcHygfxbMLSHQokmYN\n+abSusif3k9Enn0uh0aFXbNrSSlPR6riKoyCnP7y6M/j3SmszO42CTUheRaGDh3W\nrhOf38vzz57/klwVb6wazu/lnYWcu5X6VQBmTakdTW/bwNu/Dd0KWLpsaJA0zyLW\nlop7vkFhhOcnKmFUQj5fPysOfAMpPOO6vpd9WOTTW464YHHYwxR5vNr+TrfUiS7M\ndSL0ECcADltjGMWcTdus5lmloIP2WzZCIRVlBxu9cDQU0C+mgv74AqQMfWOUK3AK\nGKFmG0UhM5+55uPhS5yBHCoQl8k+K343vHilRh/uu9ftZJvRF9PGvOCRMzxvUg/m\nnmgxdN7R1KX9L6VnLYzqxgSp+mE1Ll2lO/fV74Y/O8qDDM3XEtO9fzs4qiPpwT4u\n3mTAh2x2mz1uogZhdpK/fOMZDIJLdj7VliUaRqq3+w6khHPUlBgZiFtL3c0K91CA\nUN+04ELI14kIP1bwA+96cLFk6Oo25uILU572zmHUrMpUx1KN2fAjV4X/8CgEtif7\n4ygqcn/7LawaJXzGzabiBlmzILpygwTPqIgx97CmOpSukc3oTYAJKBTtWzgtXWDz\nQxG6Sf5bquwib73dwOKPz7NcMR0I9iDR+saC9FXUVy9bbApFkInj8Q1/mRdpbU5d\njfL41SJp9p9hLZny3f/q2e7AtzSXW1TsL2Val+iIul5lDcZ7UVnJGAtGdYkuuw/H\nYXCln539/Xc7nI6etPLjMvjo7PdzyrsSxwa4ussu5O1Aq+s0wtVZBy0HWtNDX0H8\nNVzdqN/mIPZdnH1SMgZ9XobK+FEQOxOvbKdCgkkMJmwLWl+68FFJtDT3QjdKQoBz\nB41P+yRT80XVntDI4CEEV44E2SdXkgSvMsi053nA10Mu74RJqQrlCAi9wYX+zGd9\nZs1rgviv+10O/7G1ttnKe+OU/55CC3/AVc22UusavRBaC/UpOt0a0Tk=\n-----END ENCRYPTED PRIVATE KEY-----\n"
-      private_key_passphrase: q
+
+      private_key_path: /Users/aliakbarhasnain/.ssh/dbt_airbnb.p8
+      private_key_passphrase: "A.karachi2017"
 
       database: AIRBNB
       schema: DEV
-      threads: 1
       warehouse: COMPUTE_WH
+      threads: 1
+
   target: dev
